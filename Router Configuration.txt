@@ -1,0 +1,23 @@
+Router>en
+Router#config t 
+
+Router(config)#int fa0/0.1
+Router(config-subif)#encapsulation dot1q 10
+Router(config-subif)#ip add 192.168.10.5 255.255.255.0
+Router(config-subif)#no shut
+Router(config-subif)#ex
+
+Router(config)#int fa0/0.2
+Router(config-subif)#encapsulation dot1q 20
+Router(config-subif)#ip add 192.168.20.5 255.255.255.0
+Router(config-subif)#no shut
+Router(config-subif)#ex
+
+Router(config)#int fa0/0.3
+Router(config-subif)#encapsulation dot1q 30
+Router(config-subif)#ip add 192.168.30.5 255.255.255.0
+Router(config-subif)#no shut 
+Router(config-subif)#ex
+
+Router(config)#int fa0/0
+Router(config-if)#no shut
